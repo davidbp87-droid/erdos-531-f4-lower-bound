@@ -8,7 +8,7 @@ integers with sum(A) ≤ N whose nonempty subset sums are all one colour.
 of {1,…,398} with no monochromatic 4-set. SHA-256: 5c2b38762c9fb647647715a10d507aef50f164a779442531c2cece3c5bdd705f.
 
 **Repository.** https://github.com/davidbp87-droid/erdos-531-f4-lower-bound
-(commit COMMIT)
+(commit 0b0807fd38513809aa0e36e3aeaae22b4ee02342)
 
 **How to check (two independent programs, no trust in the search).**
 
